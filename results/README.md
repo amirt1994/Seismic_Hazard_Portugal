@@ -4,18 +4,16 @@ OpenQuake classical PSHA for 11 sites (cities) in Portugal, 50-year investigatio
 
 | folder | content | status |
 |---|---|---|
-| `uhs/` | uniform hazard spectra (figures for all cities and per city, csv) | available for the baseline GMMs and Taherian tests 2 to 6 |
-| `hazard_curves/` | mean hazard curves (probability of exceedance in 50 years vs level) by IM and city, csv | available for the same runs |
+| `uhs/` | uniform hazard spectra (figures for all cities and per city, csv) | available for the baseline GMMs |
+| `hazard_curves/` | mean hazard curves (probability of exceedance in 50 years vs level) by IM and city, csv | available for the baseline GMMs |
 | `hazard_maps/` | hazard maps for different IMs and return periods | to be added |
 | `disaggregation/` | disaggregation for different IMs, locations and return periods | to be added |
 
 ## Runs included
 
 * `baseline_models`: four GMMs run together in one job, each with its own results: Kotha 2020 HighStress-Slow, Kotha 2020 default (ESHM20 region 5), Xana et al. 2026 and the first version of Taherian 2025 (before the tests in `validation/gmm_tests/`).
-* `taherian_tests/test02 ... test06`: one job per test version of the Taherian GMM (see `validation/gmm_tests/README.md`), the other three GMMs are drawn for comparison from the baseline run. **In these folders the orange curve labelled "Taherian 2025" is the test version of that folder, not the final model.**
-* `taherian_tests/comparison_of_tests`: UHS of several test versions in one figure.
 
-Not yet run: tests 7 and 8, and the final Taherian 2025 model (= test 8, `input_models/gmm/final/`). Results for the final model will be added to this folder.
+Not yet run: the final Taherian 2025 model (= test 8, `input_models/gmm/final/`). Results for the final model will be added to this folder.
 
 ## File names
 
