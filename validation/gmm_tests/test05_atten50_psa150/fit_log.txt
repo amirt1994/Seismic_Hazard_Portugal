@@ -1,9 +1,0 @@
-[inland] theta: Mh=5.78 h0=19.27 h1=0.00 (145 it, 26s)
-[inland] held-out events: PGA rms=0.858 R2=0.884 | SA1s rms=0.746 R2=0.954 | mean bias=+0.0607
-[inland] release fit: n=459,919 events=5,999  PGA: R2=0.884 tau=0.759 phi=0.408  SA1s: tau=0.690 phi=0.295
-[inland] PGA coefs: c0=+5.1260, c1=-0.3719, c2=-1.0114, c3=-1.9305, c4=+0.4848, c5=-0.0003, c6=-0.0503, c7=-0.0251
-[offshore] theta: Mh=6.59 h0=21.85 h1=5.74 (116 it, 26s)
-[offshore] held-out events: PGA rms=1.219 R2=0.794 | SA1s rms=1.169 R2=0.908 | mean bias=-0.0110
-[offshore] release fit: n=460,029 events=6,001  PGA: R2=0.783 tau=1.185 phi=0.382  SA1s: tau=1.147 phi=0.330
-[offshore] PGA coefs: c0=+3.9219, c1=+0.1070, c2=-1.0303, c3=-1.9516, c4=+0.3217, c5=-0.0010, c6=-0.0442, c7=-0.0456
-saved new_gmm_coeffs_test5.json
