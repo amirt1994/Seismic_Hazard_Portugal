@@ -1,0 +1,9 @@
+[inland] theta: Mh=5.62 h0=15.21 h1=1.83 (107 it, 23s)
+[inland] held-out events: PGA rms=0.824 R2=0.900 | SA1s rms=0.742 R2=0.950 | mean bias=+0.0527
+[inland] release fit: n=459,919 events=5,999  PGA: R2=0.900 tau=0.760 phi=0.326  SA1s: tau=0.684 phi=0.307
+[inland] PGA coefs: c0=-0.3348, c1=+0.3729, c2=-0.9159, c3=-1.4216, c4=+0.2799, c5=-0.0062, c6=-0.0476, c7=-0.0251
+[offshore] theta: Mh=5.69 h0=18.96 h1=3.52 (124 it, 25s)
+[offshore] held-out events: PGA rms=1.202 R2=0.804 | SA1s rms=1.161 R2=0.902 | mean bias=-0.0176
+[offshore] release fit: n=460,029 events=6,001  PGA: R2=0.792 tau=1.182 phi=0.342  SA1s: tau=1.143 phi=0.326
+[offshore] PGA coefs: c0=-0.0569, c1=+0.6365, c2=-0.9418, c3=-1.5397, c4=+0.2166, c5=-0.0043, c6=-0.0431, c7=-0.0456
+saved new_gmm_coeffs_kothashape.json
