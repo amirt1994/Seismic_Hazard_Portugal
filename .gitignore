@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OpenQuake datastores and large intermediate files (kept outside git)
+*.hdf5
+*.csv.gz
+*.npz
+oqdata/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
