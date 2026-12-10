@@ -4,7 +4,7 @@
 
 | file | class | model |
 |---|---|---|
-| `taherian_2025_inland.py`, `taherian_2025_offshore.py` | `Taherian2025Inland`, `Taherian2025Offshore` | Taherian 2025 (regression on EXSIM simulations; latest fit = test 8 in `validation/gmm_tests/`) |
+| `taherian_2025_inland.py`, `taherian_2025_offshore.py` | `Taherian2025Inland`, `Taherian2025Offshore` | Taherian 2025 (regression on EXSIM stochastic simulations; variance terms from Taherian et al. 2024) |
 | `xana_2025_inland.py`, `xana_2025_offshore.py` | `Morgadoetal2026_inland`, `Morgadoetal2026_offshore` | Xana et al. 2026 |
 | `kotha_2020.py` | `KothaEtAl2020ESHM20` | Kotha et al. 2020 (unmodified OpenQuake file) |
 
